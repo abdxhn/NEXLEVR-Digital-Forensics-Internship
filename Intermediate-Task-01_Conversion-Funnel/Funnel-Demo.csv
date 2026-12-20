@@ -1,0 +1,6 @@
+Stage,Simulated sessions,Next stage,Sessions lost,Drop-off rate,Step conversion,Share of starting sessions
+Store landing,1000,Product view,220,22.00%,78.00%,100.00%
+Product view,780,Add to cart,390,50.00%,50.00%,78.00%
+Add to cart,390,Checkout start,117,30.00%,70.00%,39.00%
+Checkout start,273,Purchase,78,28.57%,71.43%,27.30%
+Purchase,195,,,,,19.50%
