@@ -1,0 +1,10 @@
+Map,Element or threshold,Count,Denominator,Unit,Share,Source image
+Click,"Google sign-in, rank 2",1502,8707,clicks,17.25%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering.png
+Click,"Microsoft sign-in, rank 3",569,8707,clicks,6.53%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering.png
+Click,"Introduction, rank 6",320,8707,clicks,3.68%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering.png
+Scroll,Reached 20% depth,27,27,page views,100.00%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering2.png
+Scroll,Reached 45% depth,26,27,page views,96.30%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering2.png
+Scroll,Reached 50% depth,5,27,page views,18.52%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering2.png
+Area,Header navigation,6081,16697,clicks,36.42%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering3.png
+Area,Main introduction,1969,16697,clicks,11.79%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering3.png
+Area,Feature tabs section,1317,16697,clicks,7.89%,https://clarity.microsoft.com/blog/wp-content/uploads/2021/06/mastering3.png
