@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campaign evidence | Abdullah Hussain</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f6;color:#142e46;font:16px/1.5 system-ui}main{max-width:940px;margin:5vh auto;padding:0 20px}header{font-size:13px;letter-spacing:2px;color:#00695f;font-weight:bold}h1{font-size:clamp(27px,5vw,43px);letter-spacing:-1px;margin:12px 0}p{margin:8px 0 19px}nav{display:flex;flex-wrap:wrap;gap:8px}a{border-radius:7px;background:#15344d;color:white;text-decoration:none;padding:10px 16px;font-weight:600}a:hover,a:focus,a[aria-current]{background:#00766b}section{margin:24px 0 12px;padding:24px;background:white;border:1px solid #d5e1e5;border-radius:12px}h2{margin:0 0 14px;font-size:22px}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}dt,small{color:#486074;font-size:14px}dd{margin:4px 0;font-weight:700;color:#00675f;font-size:18px;overflow-wrap:anywhere}code{display:block;background:#eff5f6;padding:14px;overflow-wrap:anywhere;border-radius:6px;font-size:14px}footer{color:#496275;font-size:14px}strong{color:#00675f}
+</style>
+<main>
+<header>NEXLEVR &nbsp; / &nbsp; DIGITAL FORENSICS &nbsp; / &nbsp; TASK 03</header>
+<h1>Which post led to this visit?</h1>
+<p>Open a test link to see how the same landing page distinguishes two LinkedIn posts.</p>
+<nav>
+<a href="?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=forensics_lab&amp;utm_content=diagram_post">Diagram post</a>
+<a href="?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=forensics_lab&amp;utm_content=report_post">Report post</a>
+<a href="?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=forensics_lab&amp;utm_content=story">Instagram story</a>
+<a href="?">Untagged visit</a>
+</nav>
+<section><small>LANDING PAGE &nbsp; / &nbsp; CURRENT VISIT</small>
+<h2 id="status"></h2><dl id="fields"></dl><code id="query"></code></section>
+<footer>Abdullah Hussain · Local demonstration. This page reads the URL in your browser. It sends no analytics events and stores no personal data.</footer>
+</main>
+<script>
+const params=new URLSearchParams(location.search);
+const keys=['utm_source','utm_medium','utm_campaign','utm_content'];
+const fields=document.getElementById('fields');
+for (const key of keys){
+ const pair=document.createElement('div'), label=document.createElement('dt'), value=document.createElement('dd');
+ label.textContent=key;value.textContent=params.getAll(key).join(' / ')||'Missing';
+ pair.append(label,value);fields.append(pair)
+}
+const match=[...document.links].find(link=>{
+ const p=new URL(link.href).searchParams;
+ return keys.every(k=>p.getAll(k).length===params.getAll(k).length&&p.get(k)===params.get(k))
+});
+const none=keys.every(k=>!params.has(k));
+document.getElementById('status').textContent=none?'No campaign attribution':match?'Matched link: '+match.textContent:'Unmatched or incomplete campaign';
+document.getElementById('query').textContent=location.search||'No query parameters';
+if(match)match.setAttribute('aria-current','page');
+</script></html>
